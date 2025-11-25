@@ -1,0 +1,6 @@
+- fileName : String
+- keywords : String[]
+-------------------------
++ KeywordCounter(fileName : String)
++ countKeywords() : int
++ main(args : String[]) : void
